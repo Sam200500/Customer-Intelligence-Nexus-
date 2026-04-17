@@ -1,0 +1,9 @@
+product_category,aspect,requirement_phrase,mentions,criticality,urgency_score
+Smartphones,Battery,refill much faster,4,1.0221052631578948,5.022105263157895
+Appliances,Cleaning,be easier to rinse quickly,5,0.0,5.0
+Appliances,Packaging Durability,better box protection,4,0.0,4.0
+Audio,Battery,more backup for travel,4,0.0,4.0
+Fashion,Comfort,a clearer size chart,4,0.0,4.0
+Wearables,Battery,charging too often,4,0.0,4.0
+Wearables,Battery,dock more easily,2,0.0,2.0
+Wearables,Durability,better long-term durability,2,0.0,2.0

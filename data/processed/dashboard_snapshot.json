@@ -1,0 +1,10 @@
+{
+  "total_reviews": 1500,
+  "positive_reviews": 948,
+  "neutral_reviews": 302,
+  "negative_reviews": 250,
+  "average_sentiment": 0.369,
+  "top_pain_point": "Shipping in Appliances",
+  "top_complaint_cluster": "packaging / needs / durability",
+  "high_risk_churn_events": 220
+}
