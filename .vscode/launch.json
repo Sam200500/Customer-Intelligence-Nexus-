@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Review Pipeline (Pandas)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/engine/pipeline.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--num-reviews",
+        "1500",
+        "--engine",
+        "pandas",
+        "--force-refresh"
+      ],
+      "justMyCode": true
+    },
+    {
+      "name": "Launch Streamlit Dashboard",
+      "type": "python",
+      "request": "launch",
+      "module": "streamlit",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "run",
+        "dashboard/app.py",
+        "--server.headless=true",
+        "--server.port=8501"
+      ],
+      "preLaunchTask": "Pipeline (Pandas)",
+      "justMyCode": true
+    }
+  ]
+}
+

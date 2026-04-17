@@ -108,6 +108,21 @@ This creates dashboard-ready outputs inside `data/processed/`.
 streamlit run dashboard/app.py
 ```
 
+## Run In VS Code
+
+This repository now includes [launch.json](/C:/Users/Syamdharsan/OneDrive/Desktop/New%20folder%20(2)/.vscode/launch.json) and [tasks.json](/C:/Users/Syamdharsan/OneDrive/Desktop/New%20folder%20(2)/.vscode/tasks.json) so you can run everything from the VS Code Run and Debug panel.
+
+Use these options inside VS Code:
+
+- `Run Review Pipeline (Pandas)` to regenerate the processed outputs.
+- `Launch Streamlit Dashboard` to refresh the pipeline first and then start the app at `http://localhost:8501`.
+
+If you prefer the terminal inside VS Code, this command works there as well:
+
+```bash
+python -m streamlit run dashboard/app.py --server.headless=true --server.port=8501
+```
+
 ## Useful commands
 
 Generate a larger demo dataset:
@@ -151,4 +166,3 @@ After the pipeline runs, `data/processed/` will contain:
 - Precision: aspect-level sentiment instead of only review-level sentiment.
 - Actionability: requirement extraction and urgent fix ranking.
 - Executive usability: a polished dashboard instead of terminal-only output.
-
